@@ -11,3 +11,10 @@ Creating my first web page using HTML.
 
 Added a header and footer to the HTML page.
 Included CSS styles to improve the appearance of the website.
+
+## Website Content and Images
+
+Added website content and navigation menu.
+Created an images folder containing three images.
+Added an image gallery.
+Improved the website design using CSS.
