@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -51,12 +51,19 @@
             border-radius: 8px;
         }
 
-        img {
-            width: 100%;
-            max-width: 400px;
-            border-radius: 8px;
+        .gallery {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .gallery img {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
             display: block;
-            margin: 15px auto;
         }
 
         footer {
@@ -96,11 +103,11 @@
         <section id="gallery">
             <h2>My Image Gallery</h2>
 
-            <img src="images/image1.jpg" alt="Gallery image 1">
-
-            <img src="images/image2.jpg" alt="Gallery image 2">
-
-            <img src="images/image3.jpg" alt="Gallery image 3">
+            <div class="gallery">
+                <img src="images/envelope-white.png" alt="Email">
+                <img src="images/location-white.png" alt="Location">
+                <img src="images/telephone-white.png" alt="Telephone">
+            </div>
 
         </section>
 
@@ -112,3 +119,4 @@
 
 </body>
 </html>
+```
