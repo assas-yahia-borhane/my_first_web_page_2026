@@ -1,20 +1,23 @@
-# my_first_web_page_2026
-My first web page using HTML and CSS
+## Activity IV - From my web page to my web app
 
-# My First Web Page
+### Multiple Pages
 
-## Activity III
+- Created a css folder to store the external stylesheet.
+- Created a styles.css file and moved the CSS from index.html into it.
+- Linked index.html to the external CSS file.
+- Created a pages folder.
+- Created an about.html page inside the pages folder.
+- Linked about.html to the global styles.css file using relative paths.
+- Updated the navigation links on both pages.
+- Added relative paths to navigate between pages.
+- Added an active navigation class to identify the current page.
+- Added additional CSS styles for the About page.
+- Tested the navigation between Home, About and Gallery.
 
-Creating my first web page using HTML.
+### Project Structure
 
-## Header, Footer and CSS
-
-Added a header and footer to the HTML page.
-Included CSS styles to improve the appearance of the website.
-
-## Website Content and Images
-
-Added website content and navigation menu.
-Created an images folder containing three images.
-Added an image gallery.
-Improved the website design using CSS.
+- index.html
+- css/styles.css
+- pages/about.html
+- images/
+- README.md
